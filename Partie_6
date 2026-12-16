@@ -1,0 +1,26 @@
+def saisir_notes(etudiant):
+
+    python = float(input("Note de Python : "))
+    maths = float(input("Note de Mathématiques : "))
+    anglais = float(input("Note d'Anglais : "))
+
+    while python < 0 or python > 20:
+        python = float(input("Note Python invalide, recommencez : "))
+
+    while maths < 0 or maths > 20:
+        maths = float(input("Note Maths invalide, recommencez : "))
+
+    while anglais < 0 or anglais > 20:
+        anglais = float(input("Note Anglais invalide, recommencez : "))
+
+    etudiant["notes"] = {
+        "Python": python,
+        "Mathématiques": maths,
+        "Anglais": anglais
+    }
+
+    moyenne = (python + maths + anglais) / 3
+
+    etudiant["moyenne"] = moyenne
+
+    print("Moyenne :", round(moyenne, 2))
