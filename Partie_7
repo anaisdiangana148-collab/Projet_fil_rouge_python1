@@ -1,0 +1,19 @@
+def generer_bulletin(etudiant):
+
+    print("===== BULLETIN DE NOTES =====")
+
+    print("Matricule :", etudiant["matricule"])
+    print("Nom :", etudiant["nom"])
+    print("Prénom :", etudiant["prenom"])
+
+    print("Notes :")
+
+    for matiere, note in etudiant["notes"].items():
+        print(matiere, ":", note)
+
+    print("Moyenne :", round(etudiant["moyenne"], 2))
+
+    if etudiant["moyenne"] >= 10:
+        print("Décision : ADMIS")
+    else:
+        print("Décision : AJOURNÉ")
